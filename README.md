@@ -1,0 +1,1 @@
+# sat-r_veri_analizi
